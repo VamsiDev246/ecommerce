@@ -22,7 +22,7 @@ const app = express();
 
 app.use(
   cors({
-    origin: ["http://localhost:5173", process.env.CLIENT_URL].filter(Boolean),
+    origin: "https://ecommerce-vamsi-5d12.vercel.app",
     credentials: true,
   }),
 );
